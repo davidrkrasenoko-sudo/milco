@@ -1,0 +1,42 @@
+{
+    "version": 2,
+    "settings": {
+        "appearanceTools": true,
+        "color": {
+            "palette": [
+                {
+                    "slug": "primary",
+                    "color": "#2e7d32",
+                    "name": "MILCO Green"
+                },
+                {
+                    "slug": "secondary",
+                    "color": "#ff9800",
+                    "name": "MILCO Orange"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "Arial, sans-serif",
+                    "slug": "system-font",
+                    "name": "System Font"
+                }
+            ]
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "#f4f4f4",
+            "text": "#333333"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "#2e7d32"
+                }
+            }
+        }
+    }
+}
